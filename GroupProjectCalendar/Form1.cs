@@ -58,5 +58,12 @@ namespace GroupProjectCalendar
             
 
         }
+
+        private void LogoutButton_Click(object sender, EventArgs e)
+        {
+            currUser = null;
+            CalendarPanel.Visible = false;
+            LoginPanel.Visible = true;
+        }
     }
 }
