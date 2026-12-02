@@ -8,10 +8,15 @@ namespace GroupProjectCalendar
 {
     public class Event
     {
-        public int ID { get; set; }
-        public string FirstName { get; set; }
-        public string LastName { get; set; }
-        public int IsManager { get; set; }
-        //hi hi hi
+        public int EventID { get; set; }
+        public string Name { get; set; }
+        public DateTime Date { get; set; }
+        public DateTime StartTime { get; set; }
+        public DateTime EndTime { get; set; }
+        public string Location { get; set; }
+        public string Description { get; set; }
+        public bool IsMeeting { get; set; }
+        public User CreatedBy { get; set; }
+
     }
 }
