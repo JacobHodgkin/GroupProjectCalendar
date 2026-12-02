@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace GroupProjectCalendar
 {
-    internal class Event
+    public class Event
     {
     }
 }

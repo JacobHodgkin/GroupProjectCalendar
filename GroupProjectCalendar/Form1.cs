@@ -14,6 +14,10 @@ namespace GroupProjectCalendar
 {
     public partial class Form1 : Form
     {
+
+        public static User currUser = null;
+
+
         public Form1()
         {
             InitializeComponent();
@@ -35,6 +39,8 @@ namespace GroupProjectCalendar
             {
                 LoginPanel.Visible = false;
                 CalendarPanel.Visible = true;
+
+                
             }
             
 
