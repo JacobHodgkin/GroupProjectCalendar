@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using MySql.Data.MySqlClient;
 
 namespace GroupProjectCalendar
 {
@@ -30,7 +31,8 @@ namespace GroupProjectCalendar
 
         public static User login(int id)
         {
-
+            string connStr ="server=csitmariadb.eku.edu;user=ChangK;database=test;port=3306;password=Wallace#409;";
+            MySql.Data.MySqlClient.MySqlConnection conn = new MySql.Data.MySqlClient.MySqlConnection(connStr);
 
             return User(id, firstName, lastName, isManager);
         }
