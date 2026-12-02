@@ -12,6 +12,6 @@ namespace GroupProjectCalendar
         public string FirstName { get; set; }
         public string LastName { get; set; }
         public int IsManager { get; set; }
-        //hi hi 
+        //hi hi hi
     }
 }
