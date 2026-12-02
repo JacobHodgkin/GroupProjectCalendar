@@ -41,7 +41,7 @@ namespace GroupProjectCalendar
                 CalendarPanel.Visible = true;
 
 
-                //Hello
+                
 
                 
             }
