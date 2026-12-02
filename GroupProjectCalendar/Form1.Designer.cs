@@ -39,11 +39,14 @@
             this.LoginButton = new System.Windows.Forms.Button();
             this.LoginPanelBanner = new System.Windows.Forms.Panel();
             this.LoginLabel = new System.Windows.Forms.Label();
+            this.CalendarBottomBanner = new System.Windows.Forms.Panel();
+            this.LogoutButton = new System.Windows.Forms.Button();
             this.TopBannerPanel.SuspendLayout();
             this.CalendarPanel.SuspendLayout();
             this.LoginPanel.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.IdLoginUpDown)).BeginInit();
             this.LoginPanelBanner.SuspendLayout();
+            this.CalendarBottomBanner.SuspendLayout();
             this.SuspendLayout();
             // 
             // TopBannerPanel
@@ -89,6 +92,7 @@
             // 
             // CalendarPanel
             // 
+            this.CalendarPanel.Controls.Add(this.CalendarBottomBanner);
             this.CalendarPanel.Controls.Add(this.TopBannerPanel);
             this.CalendarPanel.Location = new System.Drawing.Point(0, 0);
             this.CalendarPanel.Name = "CalendarPanel";
@@ -164,6 +168,26 @@
             this.LoginLabel.TabIndex = 0;
             this.LoginLabel.Text = "Personal Calendar Login";
             // 
+            // CalendarBottomBanner
+            // 
+            this.CalendarBottomBanner.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.CalendarBottomBanner.Controls.Add(this.LogoutButton);
+            this.CalendarBottomBanner.Location = new System.Drawing.Point(-2, 473);
+            this.CalendarBottomBanner.Name = "CalendarBottomBanner";
+            this.CalendarBottomBanner.Size = new System.Drawing.Size(1025, 47);
+            this.CalendarBottomBanner.TabIndex = 1;
+            // 
+            // LogoutButton
+            // 
+            this.LogoutButton.Font = new System.Drawing.Font("Arial", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.LogoutButton.Location = new System.Drawing.Point(896, 11);
+            this.LogoutButton.Name = "LogoutButton";
+            this.LogoutButton.Size = new System.Drawing.Size(87, 29);
+            this.LogoutButton.TabIndex = 0;
+            this.LogoutButton.Text = "Logout";
+            this.LogoutButton.UseVisualStyleBackColor = true;
+            this.LogoutButton.Click += new System.EventHandler(this.LogoutButton_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -181,6 +205,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.IdLoginUpDown)).EndInit();
             this.LoginPanelBanner.ResumeLayout(false);
             this.LoginPanelBanner.PerformLayout();
+            this.CalendarBottomBanner.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -199,6 +224,8 @@
         private System.Windows.Forms.NumericUpDown IdLoginUpDown;
         private System.Windows.Forms.Button LoginButton;
         private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Panel CalendarBottomBanner;
+        private System.Windows.Forms.Button LogoutButton;
     }
 }
 
