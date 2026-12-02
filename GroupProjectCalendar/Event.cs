@@ -52,7 +52,7 @@ namespace GroupProjectCalendar
                 cmd.Parameters.AddWithValue("@location", Location);
                 cmd.Parameters.AddWithValue("@description", Description);
                 cmd.Parameters.AddWithValue("@isMeeting", IsMeeting);
-                cmd.Parameters.AddWithValue("@createdBy", CreatedBy.ID);
+                //cmd.Parameters.AddWithValue("@createdBy", CreatedBy.ID);
 
                 cmd.ExecuteNonQuery();
 
