@@ -29,53 +29,33 @@
         private void InitializeComponent()
         {
             this.TopBannerPanel = new System.Windows.Forms.Panel();
-            this.CalendarLabel = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
             this.CoordinateMeetingButton = new System.Windows.Forms.Button();
+            this.UserTypeLabel = new System.Windows.Forms.Label();
+            this.CalendarLabel = new System.Windows.Forms.Label();
             this.CalendarPanel = new System.Windows.Forms.Panel();
             this.LoginPanel = new System.Windows.Forms.Panel();
+            this.label2 = new System.Windows.Forms.Label();
+            this.IdLoginUpDown = new System.Windows.Forms.NumericUpDown();
+            this.LoginButton = new System.Windows.Forms.Button();
             this.LoginPanelBanner = new System.Windows.Forms.Panel();
             this.LoginLabel = new System.Windows.Forms.Label();
-            this.LoginButton = new System.Windows.Forms.Button();
-            this.IdLoginUpDown = new System.Windows.Forms.NumericUpDown();
-            this.label2 = new System.Windows.Forms.Label();
             this.TopBannerPanel.SuspendLayout();
             this.CalendarPanel.SuspendLayout();
             this.LoginPanel.SuspendLayout();
-            this.LoginPanelBanner.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.IdLoginUpDown)).BeginInit();
+            this.LoginPanelBanner.SuspendLayout();
             this.SuspendLayout();
             // 
             // TopBannerPanel
             // 
             this.TopBannerPanel.BackColor = System.Drawing.SystemColors.AppWorkspace;
             this.TopBannerPanel.Controls.Add(this.CoordinateMeetingButton);
-            this.TopBannerPanel.Controls.Add(this.label1);
+            this.TopBannerPanel.Controls.Add(this.UserTypeLabel);
             this.TopBannerPanel.Controls.Add(this.CalendarLabel);
             this.TopBannerPanel.Location = new System.Drawing.Point(-2, 1);
             this.TopBannerPanel.Name = "TopBannerPanel";
             this.TopBannerPanel.Size = new System.Drawing.Size(1025, 100);
             this.TopBannerPanel.TabIndex = 0;
-            // 
-            // CalendarLabel
-            // 
-            this.CalendarLabel.AutoSize = true;
-            this.CalendarLabel.Font = new System.Drawing.Font("Arial", 21F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.CalendarLabel.Location = new System.Drawing.Point(14, 8);
-            this.CalendarLabel.Name = "CalendarLabel";
-            this.CalendarLabel.Size = new System.Drawing.Size(318, 41);
-            this.CalendarLabel.TabIndex = 0;
-            this.CalendarLabel.Text = "Personal Calendar";
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(549, 21);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(99, 24);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "User Type: ";
             // 
             // CoordinateMeetingButton
             // 
@@ -87,10 +67,30 @@
             this.CoordinateMeetingButton.Text = "Coordinate Meeting";
             this.CoordinateMeetingButton.UseVisualStyleBackColor = false;
             // 
+            // UserTypeLabel
+            // 
+            this.UserTypeLabel.AutoSize = true;
+            this.UserTypeLabel.Font = new System.Drawing.Font("Arial Narrow", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.UserTypeLabel.Location = new System.Drawing.Point(549, 21);
+            this.UserTypeLabel.Name = "UserTypeLabel";
+            this.UserTypeLabel.Size = new System.Drawing.Size(99, 24);
+            this.UserTypeLabel.TabIndex = 1;
+            this.UserTypeLabel.Text = "User Type: ";
+            // 
+            // CalendarLabel
+            // 
+            this.CalendarLabel.AutoSize = true;
+            this.CalendarLabel.Font = new System.Drawing.Font("Arial", 21F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.CalendarLabel.Location = new System.Drawing.Point(14, 8);
+            this.CalendarLabel.Name = "CalendarLabel";
+            this.CalendarLabel.Size = new System.Drawing.Size(318, 41);
+            this.CalendarLabel.TabIndex = 0;
+            this.CalendarLabel.Text = "Personal Calendar";
+            // 
             // CalendarPanel
             // 
             this.CalendarPanel.Controls.Add(this.TopBannerPanel);
-            this.CalendarPanel.Location = new System.Drawing.Point(-2, 1);
+            this.CalendarPanel.Location = new System.Drawing.Point(0, 0);
             this.CalendarPanel.Name = "CalendarPanel";
             this.CalendarPanel.Size = new System.Drawing.Size(1022, 516);
             this.CalendarPanel.TabIndex = 1;
@@ -108,6 +108,41 @@
             this.LoginPanel.Size = new System.Drawing.Size(1016, 520);
             this.LoginPanel.TabIndex = 1;
             this.LoginPanel.Paint += new System.Windows.Forms.PaintEventHandler(this.LoginPanel_Paint);
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Arial", 21F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(288, 230);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(417, 41);
+            this.label2.TabIndex = 3;
+            this.label2.Text = "Please input Id for Login";
+            // 
+            // IdLoginUpDown
+            // 
+            this.IdLoginUpDown.Font = new System.Drawing.Font("Microsoft Sans Serif", 21F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.IdLoginUpDown.Location = new System.Drawing.Point(447, 314);
+            this.IdLoginUpDown.Maximum = new decimal(new int[] {
+            99,
+            0,
+            0,
+            0});
+            this.IdLoginUpDown.Name = "IdLoginUpDown";
+            this.IdLoginUpDown.Size = new System.Drawing.Size(73, 47);
+            this.IdLoginUpDown.TabIndex = 2;
+            // 
+            // LoginButton
+            // 
+            this.LoginButton.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.LoginButton.Font = new System.Drawing.Font("Arial", 21F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.LoginButton.Location = new System.Drawing.Point(414, 438);
+            this.LoginButton.Name = "LoginButton";
+            this.LoginButton.Size = new System.Drawing.Size(139, 70);
+            this.LoginButton.TabIndex = 1;
+            this.LoginButton.Text = "Login";
+            this.LoginButton.UseVisualStyleBackColor = false;
+            this.LoginButton.Click += new System.EventHandler(this.LoginButton_Click);
             // 
             // LoginPanelBanner
             // 
@@ -129,48 +164,13 @@
             this.LoginLabel.TabIndex = 0;
             this.LoginLabel.Text = "Personal Calendar Login";
             // 
-            // LoginButton
-            // 
-            this.LoginButton.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.LoginButton.Font = new System.Drawing.Font("Arial", 21F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.LoginButton.Location = new System.Drawing.Point(414, 438);
-            this.LoginButton.Name = "LoginButton";
-            this.LoginButton.Size = new System.Drawing.Size(139, 70);
-            this.LoginButton.TabIndex = 1;
-            this.LoginButton.Text = "Login";
-            this.LoginButton.UseVisualStyleBackColor = false;
-            this.LoginButton.Click += new System.EventHandler(this.LoginButton_Click);
-            // 
-            // IdLoginUpDown
-            // 
-            this.IdLoginUpDown.Font = new System.Drawing.Font("Microsoft Sans Serif", 21F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.IdLoginUpDown.Location = new System.Drawing.Point(447, 314);
-            this.IdLoginUpDown.Maximum = new decimal(new int[] {
-            99,
-            0,
-            0,
-            0});
-            this.IdLoginUpDown.Name = "IdLoginUpDown";
-            this.IdLoginUpDown.Size = new System.Drawing.Size(73, 47);
-            this.IdLoginUpDown.TabIndex = 2;
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Arial", 21F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(288, 230);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(417, 41);
-            this.label2.TabIndex = 3;
-            this.label2.Text = "Please input Id for Login";
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1016, 520);
-            this.Controls.Add(this.LoginPanel);
             this.Controls.Add(this.CalendarPanel);
+            this.Controls.Add(this.LoginPanel);
             this.Name = "Form1";
             this.Text = "Form1";
             this.TopBannerPanel.ResumeLayout(false);
@@ -178,9 +178,9 @@
             this.CalendarPanel.ResumeLayout(false);
             this.LoginPanel.ResumeLayout(false);
             this.LoginPanel.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.IdLoginUpDown)).EndInit();
             this.LoginPanelBanner.ResumeLayout(false);
             this.LoginPanelBanner.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.IdLoginUpDown)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -190,7 +190,7 @@
 
         private System.Windows.Forms.Panel TopBannerPanel;
         private System.Windows.Forms.Button CoordinateMeetingButton;
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label UserTypeLabel;
         private System.Windows.Forms.Label CalendarLabel;
         private System.Windows.Forms.Panel CalendarPanel;
         private System.Windows.Forms.Panel LoginPanel;

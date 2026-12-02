@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using 
+
 
 
 namespace GroupProjectCalendar
@@ -35,15 +35,25 @@ namespace GroupProjectCalendar
 
         private void LoginButton_Click(object sender, EventArgs e)
         {
-            if(User.login((int)IdLoginUpDown.Value) != null)
+            currUser = User.login((int)IdLoginUpDown.Value);
+            if(currUser != null)
             {
+                //personalize the labels to the current user
+                CalendarLabel.Text = currUser.getFirstName() + "'s Personal Calendar";
+                if (currUser.getIsManager() == true)
+                    UserTypeLabel.Text = "User Type: Manager";
+
+                else
+                    UserTypeLabel.Text = "User Type: Employee";
+
+                //make the calendar visible
                 LoginPanel.Visible = false;
                 CalendarPanel.Visible = true;
+            }
 
-
-                
-
-                
+            else
+            {
+                MessageBox.Show("Login failed. Please try another Id.");
             }
             
 
